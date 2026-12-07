@@ -121,3 +121,6 @@ Quy tắc khi làm tập mới:
 3. Câu nào máy đọc nhận diện sai sau 6 lần thử thì viết lại câu, không lưu cache câu sai (đã được chặn tự động).
 4. Dựng bằng `make.sh`, kiểm tra bằng `qa.py`. Chỉ xem `qa_sheet.jpg` một lần. Nếu chỉ một vài câu lỗi, sửa câu đó; không cần dựng lại toàn bộ nếu không cần.
 5. Sau mỗi tập, ghi một dòng số liệu (thời gian từng bước, số câu phải tạo lại) để theo dõi.
+
+## 17. Vùng lưới TikTok 3:4 (anh Bình 07/12/2026)
+- Lưới hồ sơ TikTok cắt giữa video 1080×1440 (y 240–1680). Dải chữ đỏ #hook đặt top:268px, nhãn #tag top:418px để hiện trọn trong ô lưới. Mọi tập từ Tập 16 copy page.html của tập trước (đã sửa).
