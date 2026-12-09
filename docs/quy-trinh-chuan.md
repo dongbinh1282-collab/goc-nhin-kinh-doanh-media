@@ -124,3 +124,4 @@ Quy tắc khi làm tập mới:
 
 ## 17. Vùng lưới TikTok 3:4 (anh Bình 07/12/2026)
 - Lưới hồ sơ TikTok cắt giữa video 1080×1440 (y 240–1680). Dải chữ đỏ #hook đặt top:268px, nhãn #tag top:418px để hiện trọn trong ô lưới. Mọi tập từ Tập 16 copy page.html của tập trước (đã sửa).
+- Dải chữ đỏ #hook phải nằm 1 dòng (tối đa ~22 ký tự); xem khung đầu trong vùng 3:4 trước khi giao.

@@ -1,0 +1,66 @@
+[
+[
+[
+"Doanh nghiệp giảm giá nhiều lần để giữ một nhóm khách hàng, nhưng nhóm này vẫn rời đi ngay khi có nơi báo giá thấp hơn.",
+"n"
+]
+],
+[
+[
+"Nhóm khách này chỉ chọn theo giá, vì vậy mỗi lần giảm giá chỉ giữ được họ trong một thời gian ngắn.",
+"n"
+]
+],
+[
+[
+"Dấu hiệu thứ nhất là khách chỉ hỏi giá, kể cả khi được giới thiệu về quy cách vật liệu, thời gian bảo hành và tiến độ giao hàng.",
+"f"
+]
+],
+[
+[
+"Dấu hiệu thứ hai là khách tiếp tục yêu cầu giảm thêm sau khi hai bên đã thống nhất giá.",
+"f"
+]
+],
+[
+[
+"Dấu hiệu thứ ba là khách nhiều lần ngừng đặt hàng rồi quay lại, lần nào cũng kèm yêu cầu một mức giá thấp hơn.",
+"f"
+]
+],
+[
+[
+"Các dấu hiệu này cần được xác nhận bằng số: hãy so tỷ trọng doanh thu với tỷ trọng lợi nhuận gộp của từng khách hàng.",
+"n"
+]
+],
+[
+[
+"Một khách chiếm mười sáu phần trăm doanh thu nhưng chỉ mang về bốn phần trăm lợi nhuận gộp, tức là biên lợi nhuận gộp của khách đó chỉ bằng một phần tư mức bình quân.",
+"n"
+]
+],
+[
+[
+"Với nhóm khách này, doanh nghiệp giữ đúng bảng giá, dùng mẫu báo giá có sẵn để giảm thời gian phục vụ, và dành nhân viên giỏi cho những khách hàng quan tâm đến chất lượng.",
+"n"
+]
+],
+[
+[
+"Việc để khách này rời đi chỉ hợp lý khi thời gian và năng lực sản xuất được chuyển sang những khách hàng có biên lợi nhuận cao hơn.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là cách tìm và giữ chân những khách hàng coi trọng chất lượng.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]
