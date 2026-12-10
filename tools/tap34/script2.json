@@ -1,0 +1,66 @@
+[
+[
+[
+"Vì sao giao việc xong, nhân viên vẫn hỏi lại nhiều lần hoặc làm ra kết quả khác ý?",
+"q"
+]
+],
+[
+[
+"Nguyên nhân chủ yếu là người giao chỉ nói việc cần làm, mà không nói kết quả cần đạt trông như thế nào.",
+"n"
+]
+],
+[
+[
+"Ý thứ nhất là nêu kết quả cần đạt bằng con số hoặc hình ảnh, thay cho mô tả chung chung.",
+"f"
+]
+],
+[
+[
+"Ý thứ hai là nêu thời hạn cụ thể theo ngày và giờ, không dùng những chữ như sớm hoặc khi nào xong.",
+"f"
+]
+],
+[
+[
+"Ý thứ ba là nói rõ giới hạn quyền tự quyết: việc gì nhân viên được tự làm, việc gì phải xin ý kiến.",
+"f"
+]
+],
+[
+[
+"Ý thứ tư là yêu cầu nhân viên nhắc lại bằng lời của họ, để kiểm tra hai bên đã hiểu giống nhau.",
+"f"
+]
+],
+[
+[
+"Trong một tình huống giả định, người quản lý giao mười việc mỗi tuần, mỗi việc mất thêm năm phút, tổng cộng gần một giờ.",
+"n"
+]
+],
+[
+[
+"Nếu nhờ đó chỉ cần tránh được việc làm lại mất bốn giờ, nhóm đã tiết kiệm hơn ba giờ mỗi tuần.",
+"n"
+]
+],
+[
+[
+"Giao việc rõ ràng tốn thêm vài phút của người quản lý, nhưng tiết kiệm nhiều giờ cho cả hai bên.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là cách họp giao ban ngắn gọn mà vẫn nắm được tiến độ của từng người.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]
