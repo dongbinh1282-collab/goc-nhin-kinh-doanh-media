@@ -1,0 +1,66 @@
+[
+[
+[
+"Cuối tuần, người quản lý có biết công việc của nhóm đang tốt lên hay xấu đi không?",
+"q"
+]
+],
+[
+[
+"Nhiều nhóm làm việc bận rộn mà không ai đo kết quả bằng con số, vì vậy vấn đề chỉ lộ ra khi đã muộn.",
+"n"
+]
+],
+[
+[
+"Trước hết là chọn từ ba đến năm chỉ số gắn trực tiếp với kết quả, như tỷ lệ đơn giao đúng hạn hoặc tỷ lệ làm lại.",
+"f"
+]
+],
+[
+[
+"Kế đến là ghi cạnh mỗi chỉ số một mục tiêu cụ thể, kết quả của tuần này và kết quả của tuần trước.",
+"f"
+]
+],
+[
+[
+"Thêm vào đó, mỗi chỉ số được tô màu xanh khi đạt, vàng khi gần đạt, đỏ khi không đạt, để nhìn vào là thấy ngay chỗ cần xử lý.",
+"f"
+]
+],
+[
+[
+"Sau cùng là giao mỗi chỉ số cho một người chịu trách nhiệm cập nhật trước buổi họp đầu tuần.",
+"f"
+]
+],
+[
+[
+"Giả định một nhóm đặt mục tiêu chín mươi phần trăm đơn giao đúng hạn, tuần này giao năm mươi đơn, bốn mươi bốn đơn đúng hạn, đạt tám mươi tám phần trăm.",
+"n"
+]
+],
+[
+[
+"Kết quả này thiếu hai điểm phần trăm so với mục tiêu, được tô vàng, và nhóm tìm nguyên nhân của sáu đơn trễ ngay trong tuần sau.",
+"n"
+]
+],
+[
+[
+"Bảng chỉ số tốt không cần nhiều con số, mà cần những con số được xem đều đặn mỗi tuần.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là cách nhìn lại cả năm kinh doanh bằng một vài con số chính.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]
