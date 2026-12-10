@@ -19,7 +19,7 @@ def dur(fn): return float(subprocess.check_output(['ffprobe','-v','error','-show
 for i,sc in enumerate(S):
     t=0.2;ws=[]
     for j,(txt,st) in enumerate(sc):
-        NUM={'hai','ba','bốn','năm','tám','chín','mươi','mười','một','phần','trăm','thứ'}
+        NUM={'hai','ba','bốn','năm','tám','chín','mươi','mười','một','phần','trăm','thứ','phẩy','mốt','sáu','bảy','tư','linh','nghìn'}
         exp=[w for w in re.findall(r'\w+',txt.lower()) if w not in NUM]
         h=hashlib.md5(txt.encode()).hexdigest()[:12]; cw=os.path.join(CD,f'{h}.wav'); cj=os.path.join(CD,f'{h}.json')
         if os.path.exists(cw) and os.path.exists(cj):
