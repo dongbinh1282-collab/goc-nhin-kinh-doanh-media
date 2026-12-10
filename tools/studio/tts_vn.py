@@ -31,7 +31,7 @@ for i,sc in enumerate(S):
             continue
         tts,voice=TTSget(); WM=WMget()
         best=None
-        for tr in range(6):
+        for tr in range(int(os.environ.get('TRIES','6'))):
             a=tts.infer(text=txt,voice=voice);tts.save(a,f'r{k}.wav')
             subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'r{k}.wav','-af','silenceremove=start_periods=1:start_threshold=-55dB:start_silence=0.03,areverse,silenceremove=start_periods=1:start_threshold=-55dB:start_silence=0.06,areverse,atempo=1.3','-ar','48000','-ac','1',f'c{k}_{tr}.wav'],check=True)
             subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'c{k}_{tr}.wav','-ar','16000','-ac','1','/tmp/al.wav'])

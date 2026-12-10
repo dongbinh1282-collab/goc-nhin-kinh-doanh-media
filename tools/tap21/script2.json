@@ -1,0 +1,72 @@
+[
+[
+[
+"Mỗi tháng doanh nghiệp chi tiền cho nhiều kênh tiếp thị, nhưng không biết kênh nào đang tốn kém nhất cho mỗi khách hàng mới.",
+"n"
+]
+],
+[
+[
+"Khi chỉ nhìn tổng tiền quảng cáo, doanh nghiệp bỏ sót chi phí nhân sự, hoa hồng và quà tặng gắn với từng kênh.",
+"n"
+]
+],
+[
+[
+"Loại chi phí thứ nhất cần cộng vào là tiền trả trực tiếp cho kênh, như phí quảng cáo hoặc phí gian hàng triển lãm.",
+"f"
+]
+],
+[
+[
+"Loại chi phí thứ hai là phần lương của nhân viên dành thời gian cho kênh đó, tính theo tỷ lệ giờ làm.",
+"f"
+]
+],
+[
+[
+"Loại chi phí thứ ba gồm hoa hồng cho người giới thiệu và quà tặng cho khách đến từ kênh đó.",
+"f"
+]
+],
+[
+[
+"Chi phí cho mỗi khách mới bằng tổng ba loại chi phí trên chia cho số khách mới ký hợp đồng trong cùng tháng.",
+"n"
+]
+],
+[
+[
+"Một kênh mạng xã hội trong tháng tốn tổng cộng hai mươi bảy triệu đồng, gồm tiền quảng cáo và lương, mang về chín khách mới, tức ba triệu đồng cho mỗi khách.",
+"n"
+]
+],
+[
+[
+"Một gian hàng triển lãm trong cùng tháng tốn tổng cộng bốn mươi bốn triệu đồng, gồm phí thuê và lương, mang về hai khách, tức hai mươi hai triệu đồng cho mỗi khách, gấp hơn bảy lần kênh mạng xã hội.",
+"n"
+]
+],
+[
+[
+"Chi phí này chỉ đủ để kết luận khi so với lợi nhuận gộp mà mỗi khách đem về, vì một kênh đắt hơn vẫn đáng giá nếu khách từ kênh đó đem về lợi nhuận lớn hơn số tiền chi thêm.",
+"k"
+]
+],
+[
+[
+"Hãy ghi nguồn của từng khách ngay từ lần liên hệ đầu tiên, và tính cả khách ký muộn sau triển lãm, để chia chi phí đúng cho từng kênh.",
+"f"
+]
+],
+[
+[
+"Phần sau sẽ là tổng lợi nhuận mà mỗi khách hàng đem về qua nhiều năm gắn bó.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]

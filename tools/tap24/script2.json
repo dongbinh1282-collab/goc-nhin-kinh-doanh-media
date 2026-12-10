@@ -1,0 +1,60 @@
+[
+[
+[
+"Doanh nghiệp sẵn có nhiều sản phẩm phù hợp với khách cũ, nhưng ngại giới thiệu vì sợ khách thấy phiền.",
+"n"
+]
+],
+[
+[
+"Lời mời gây phiền khi không liên quan đến nhu cầu của khách, còn lời mời đúng nhu cầu giúp khách đỡ mất công tự tìm.",
+"n"
+]
+],
+[
+[
+"Yêu cầu thứ nhất là chỉ giới thiệu sản phẩm dùng cùng với thứ khách vừa mua, như phụ kiện, bộ điều khiển hoặc gói lắp đặt.",
+"f"
+]
+],
+[
+[
+"Yêu cầu thứ hai là giới thiệu vào lúc khách chuẩn bị chốt đơn mới hoặc vừa nhận hàng, thay vì gửi tin hàng loạt.",
+"f"
+]
+],
+[
+[
+"Yêu cầu thứ ba là giữ giá trị sản phẩm bán thêm ở mức nhỏ so với đơn hàng chính, để khách quyết định ngay mà không phải tính lại ngân sách.",
+"f"
+]
+],
+[
+[
+"Khi đơn hàng chính trị giá tám mươi triệu đồng, nếu cứ bốn khách có một người mua thêm phụ kiện tám triệu đồng, biên lợi nhuận gộp năm mươi phần trăm, thì lợi nhuận gộp bình quân tăng thêm một triệu đồng trên mỗi khách.",
+"n"
+]
+],
+[
+[
+"Phần lợi nhuận gộp tăng thêm này không tốn chi phí tìm khách, nhưng vẫn phải trừ hoa hồng cho nhân viên bán, nếu có.",
+"n"
+]
+],
+[
+[
+"Hãy đo tỷ lệ đồng ý của từng sản phẩm, bằng số khách mua thêm chia cho số khách được giới thiệu, và dừng sản phẩm nào có lợi nhuận gộp thu về không đủ trả công giới thiệu.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là cách đo tỷ lệ khách quay lại để biết doanh nghiệp đang giữ khách ở mức nào.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]

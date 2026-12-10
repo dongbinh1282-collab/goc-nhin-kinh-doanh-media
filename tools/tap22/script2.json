@@ -1,0 +1,72 @@
+[
+[
+[
+"Một doanh nghiệp từ chối chi chín triệu đồng để có một khách mới, vì lợi nhuận gộp từ đơn đầu tiên chỉ có bảy triệu đồng.",
+"n"
+]
+],
+[
+[
+"Quyết định này bỏ qua những lần khách quay lại mua tiếp trong các năm sau.",
+"n"
+]
+],
+[
+[
+"Yếu tố thứ nhất là phần lợi nhuận sau giá vốn của mỗi lần mua, tính theo mức bình quân.",
+"f"
+]
+],
+[
+[
+"Yếu tố thứ hai là số lần một khách mua mỗi năm.",
+"f"
+]
+],
+[
+[
+"Yếu tố thứ ba là số năm bình quân khách còn tiếp tục mua.",
+"f"
+]
+],
+[
+[
+"Khi nhân ba yếu tố này với nhau, doanh nghiệp có tổng lợi nhuận sau giá vốn mà một khách mang lại trong suốt thời gian mua hàng.",
+"n"
+]
+],
+[
+[
+"Với lợi nhuận gộp bảy triệu đồng mỗi lần mua, hai lần mỗi năm và ba năm gắn bó, tổng lợi nhuận gộp từ một khách là bốn mươi hai triệu đồng.",
+"n"
+]
+],
+[
+[
+"Sau khi trừ chín triệu đồng chi phí có khách, phần lợi nhuận gộp còn lại là ba mươi ba triệu đồng, dù đơn hàng đầu tiên chưa đủ bù.",
+"n"
+]
+],
+[
+[
+"Phần còn lại vẫn phải trả chi phí chăm sóc khách và chi phí quản lý, còn tiền thu về dần trong ba năm, vì vậy doanh nghiệp phải đủ tiền mặt để chờ.",
+"n"
+]
+],
+[
+[
+"Hãy tính ba yếu tố từ lịch sử mua hàng thật của khách cũ, tách theo từng kênh tiếp thị, rồi so với chi phí có khách của kênh đó.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là cách tăng số lần khách cũ quay lại với doanh nghiệp.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]

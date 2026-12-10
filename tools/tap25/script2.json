@@ -1,0 +1,60 @@
+[
+[
+[
+"Năm nay doanh thu vẫn tăng, nhưng doanh nghiệp không biết bao nhiêu khách cũ đã lặng lẽ rời đi.",
+"n"
+]
+],
+[
+[
+"Doanh thu tổng có thể che đi việc mất khách cũ, vì doanh thu từ khách mới thay thế phần doanh thu đã mất.",
+"n"
+]
+],
+[
+[
+"Chỉ số cần theo dõi là tỷ lệ khách quay lại: số khách của năm trước có mua lại trong năm nay, chia cho tổng số khách của năm trước.",
+"f"
+]
+],
+[
+[
+"Năm trước có hai trăm khách, năm nay một trăm bốn mươi người trong số đó mua lại, tỷ lệ quay lại là bảy mươi phần trăm.",
+"n"
+]
+],
+[
+[
+"Bước tiếp theo là tách tỷ lệ này theo nhóm sản phẩm và theo nhân viên phụ trách, để thấy chỗ nào đang mất khách.",
+"f"
+]
+],
+[
+[
+"Sau đó, hãy gọi điện cho ít nhất mười khách không quay lại để hỏi lý do, vì con số chỉ cho biết có vấn đề chứ không cho biết vấn đề là gì.",
+"f"
+]
+],
+[
+[
+"Nâng tỷ lệ này thêm mười điểm phần trăm nghĩa là giữ thêm hai mươi khách; nếu chi phí có một khách mới là mười một triệu đồng, doanh nghiệp tránh được hai trăm hai mươi triệu đồng chi phí tìm khách thay thế.",
+"n"
+]
+],
+[
+[
+"Hãy tính chỉ số này mỗi năm và so sánh qua các năm; với sản phẩm vài năm mới mua lại, hãy đổi kỳ tính theo đúng chu kỳ mua của khách.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là cách xử lý khiếu nại để giữ lại khách hàng đang không hài lòng.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]
