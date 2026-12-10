@@ -1,0 +1,66 @@
+[
+[
+[
+"Nhiều khách hàng cũ rất hài lòng, nhưng số khách chủ động giới thiệu thêm khách mới lại ít.",
+"n"
+]
+],
+[
+[
+"Khách cũ ít giới thiệu khi doanh nghiệp chưa có cơ chế rõ ràng: họ không biết cần giới thiệu ai, giới thiệu bằng cách nào và nhận lại được gì.",
+"n"
+]
+],
+[
+[
+"Việc thứ nhất là mời giới thiệu ngay sau khi khách nhận hàng và xác nhận hài lòng, kèm một đoạn giới thiệu soạn sẵn để khách gửi cho người quen.",
+"f"
+]
+],
+[
+[
+"Việc thứ hai là mô tả rõ loại khách cần được giới thiệu, để khách cũ không chuyển đến những người chỉ hỏi giá.",
+"f"
+]
+],
+[
+[
+"Việc thứ ba là đặt mức hoa hồng cố định dựa trên lợi nhuận gộp của đơn hàng mới, chỉ chi trả sau khi khách mới thanh toán đủ, và mọi khoản chi đều có giấy tờ hợp lệ.",
+"f"
+]
+],
+[
+[
+"Việc thứ tư là ghi nguồn giới thiệu cho từng đơn hàng, và mỗi quý tổng hợp số đơn, tiền hoa hồng đã trả và lợi nhuận thu về từ nguồn này.",
+"f"
+]
+],
+[
+[
+"Giả sử khách mới đặt hàng bảy mươi triệu đồng, còn lại mười tám triệu đồng sau khi trừ giá vốn; trả bốn triệu đồng hoa hồng thì phần giữ lại là mười bốn triệu đồng.",
+"n"
+]
+],
+[
+[
+"Nếu kênh quảng cáo tốn sáu triệu đồng để có một đơn hàng tương tự, phần còn lại chỉ là mười hai triệu đồng.",
+"n"
+]
+],
+[
+[
+"Chương trình có lợi khi mỗi đơn giới thiệu, sau khi trừ hoa hồng, còn lại nhiều lợi nhuận hơn một đơn từ kênh khác sau khi trừ chi phí tiếp thị.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là cách tính chi phí để có một khách hàng mới qua từng kênh tiếp thị.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]
