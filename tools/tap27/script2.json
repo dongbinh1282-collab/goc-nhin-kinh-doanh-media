@@ -1,0 +1,60 @@
+[
+[
+[
+"Doanh nghiệp xử lý xong từng khiếu nại, nhưng tháng sau những lỗi giống hệt lại xuất hiện.",
+"n"
+]
+],
+[
+[
+"Từng khiếu nại được xử lý riêng lẻ, vì vậy doanh nghiệp rất khó thấy nguyên nhân chung đằng sau chúng.",
+"n"
+]
+],
+[
+[
+"Trước hết, hãy gắn mỗi phản ánh của khách vào một nhóm nguyên nhân: sản phẩm, giao hàng, lắp đặt hoặc thái độ phục vụ.",
+"f"
+]
+],
+[
+[
+"Tiếp đó, hãy đếm số khiếu nại của từng nhóm mỗi quý và xếp từ nhiều đến ít.",
+"f"
+]
+],
+[
+[
+"Trong một quý có bốn mươi lượt phản ánh: giao hàng mười tám, lắp đặt mười hai, sản phẩm bảy và thái độ phục vụ ba, như vậy nhóm giao hàng chiếm gần một nửa.",
+"n"
+]
+],
+[
+[
+"Cuối cùng, hãy hỏi liên tiếp câu vì sao với nhóm lớn nhất, đến khi tìm ra bước nào trong quy trình gây ra lỗi.",
+"f"
+]
+],
+[
+[
+"Hỏi vì sao vài lần, doanh nghiệp có thể thấy giao hàng trễ bắt nguồn từ việc hứa ngày giao với khách khi chưa kiểm tra lịch sản xuất, chứ không phải do đội giao hàng.",
+"n"
+]
+],
+[
+[
+"Sửa đúng một điểm gốc trong quy trình có thể làm giảm cả một nhóm khiếu nại, thay vì giải quyết từng vụ việc một.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là chi phí thật của một sản phẩm phải làm lại, tính đủ từng phần.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]

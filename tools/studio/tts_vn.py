@@ -8,7 +8,7 @@ CD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'tts_cache')  # cache
 os.makedirs(CD,exist_ok=True)
 _M={}
 def WMget():
-    if 'w' not in _M: _M['w']=WhisperModel('small',compute_type='int8')
+    if 'w' not in _M: _M['w']=WhisperModel(os.environ.get('WMODEL','small'),compute_type='int8')
     return _M['w']
 def TTSget():
     if 't' not in _M: _M['t']=load(); _M['v']=_M['t'].get_preset_voice('Đức Trí')

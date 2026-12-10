@@ -1,0 +1,66 @@
+[
+[
+[
+"Tại nhiều nhà máy, các tổ sản xuất có xu hướng che giấu lỗi vì sợ bị phạt.",
+"n"
+]
+],
+[
+[
+"Khi lỗi bị che đi, doanh nghiệp mất cơ hội sửa nguyên nhân và tiếp tục chịu chi phí làm lại.",
+"n"
+]
+],
+[
+[
+"Điều kiện thứ nhất là đo tỷ lệ làm lại của mỗi tổ bằng cùng một cách: số sản phẩm phải làm lại chia cho tổng số sản phẩm đã làm trong tháng.",
+"f"
+]
+],
+[
+[
+"Điều kiện thứ hai là không phạt khi tổ tự báo lỗi, chỉ công khai con số theo tổ chứ không nêu tên cá nhân, để mọi người tập trung vào quy trình.",
+"f"
+]
+],
+[
+[
+"Điều kiện thứ ba là đặt mục tiêu giảm dần theo từng tháng, và ghi nhận tổ cải thiện nhiều nhất so với chính tổ đó tháng trước.",
+"f"
+]
+],
+[
+[
+"Một tổ làm ba trăm sản phẩm mỗi tháng, có hai mươi bảy sản phẩm phải làm lại, tỷ lệ là chín phần trăm.",
+"n"
+]
+],
+[
+[
+"Nếu giữ nguyên sản lượng và giảm tỷ lệ này đi một phần ba, tổ sẽ bớt chín sản phẩm làm lại mỗi tháng.",
+"n"
+]
+],
+[
+[
+"Nếu mỗi lần làm lại tốn trung bình một triệu hai trăm nghìn đồng, chín sản phẩm bớt được giúp giảm mười triệu tám trăm nghìn đồng chi phí mỗi tháng.",
+"n"
+]
+],
+[
+[
+"Tỷ lệ làm lại chỉ giảm bền vững khi tổ sản xuất được tham gia tìm nguyên nhân, chứ không chỉ nhận con số từ cấp trên.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là cách viết quy trình chuẩn để nhân viên mới làm đúng ngay từ đầu.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]

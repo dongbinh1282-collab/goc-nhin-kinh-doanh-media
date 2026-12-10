@@ -1,0 +1,54 @@
+[
+[
+[
+"Nhiều xưởng chỉ kiểm tra sản phẩm ở khâu cuối, khi lỗi đã đi qua mọi công đoạn.",
+"n"
+]
+],
+[
+[
+"Lỗi được phát hiện càng muộn thì chi phí sửa càng lớn, vì mỗi công đoạn sau đã cộng thêm vật tư và giờ công.",
+"n"
+]
+],
+[
+[
+"Điểm kiểm tra lập trước tiên đặt ngay sau công đoạn phát sinh nhiều lỗi nhất, căn cứ vào số liệu làm lại và các lần khách báo lỗi.",
+"f"
+]
+],
+[
+[
+"Mỗi điểm kiểm tra cần một phiếu ngắn, ghi rõ thông số cần đạt, sai số cho phép và người ký xác nhận.",
+"f"
+]
+],
+[
+[
+"Sản phẩm chưa đạt phải được giữ lại tại công đoạn đó, không chuyển sang công đoạn sau.",
+"f"
+]
+],
+[
+[
+"Một chi tiết cắt sai, nếu phát hiện ngay tại máy cắt, chỉ tốn ba trăm nghìn đồng để cắt lại; nếu đã qua ghép và sơn, phải tháo ra, cắt, ghép và sơn lại, tốn một triệu năm trăm nghìn đồng, gấp năm lần.",
+"n"
+]
+],
+[
+[
+"Mỗi tuần, hãy tính tỷ lệ đạt ở từng điểm kiểm tra, bằng số sản phẩm đạt ngay lần đầu chia cho số sản phẩm đã qua kiểm tra, để biết công đoạn nào cần cải thiện trước.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là cách công khai tỷ lệ làm lại theo tổ mà không biến thành chuyện đổ lỗi.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]
