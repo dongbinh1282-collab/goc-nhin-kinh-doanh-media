@@ -6,7 +6,7 @@
 import json, re, glob, subprocess, sys, unicodedata
 import numpy as np, soundfile as sf
 from faster_whisper import WhisperModel
-NUM={'một':'1','hai':'2','ba':'3','bốn':'4','năm':'5','sáu':'6','bảy':'7','tám':'8','chín':'9','mười':'10','tư':'4','mốt':'1','phẩy':',','linh':'0','mươi':'0','trăm':'0','nghìn':'0'}
+NUM={'một':'1','hai':'2','ba':'3','bốn':'4','năm':'5','sáu':'6','bảy':'7','tám':'8','chín':'9','mười':'10','tư':'4','mốt':'1','lăm':'5','không':'0','phẩy':',','linh':'0','mươi':'0','trăm':'0','nghìn':'0'}
 def norm(s): return [w for w in re.findall(r'\w+',unicodedata.normalize('NFC',s.lower()))]
 S=json.load(open('script2.json')); lines=[t for g in S for t,_ in g]
 m=WhisperModel('medium',compute_type='int8'); bad=[]
