@@ -1,0 +1,96 @@
+[
+[
+[
+"Tháng hai năm vừa qua, dù rơi vào kỳ nghỉ Tết, chỉ số quản trị mua hàng ngành sản xuất Việt Nam vẫn tăng lên năm mươi tư phẩy ba điểm.",
+"n"
+]
+],
+[
+[
+"Theo đơn vị khảo sát, sản lượng tháng đó tăng nhanh nhất trong mười chín tháng.",
+"n"
+]
+],
+[
+[
+"Tồn kho thành phẩm giảm xuống mức thấp nhất trong khoảng hai năm, vì hàng làm ra được giao đi ngay.",
+"n"
+]
+],
+[
+[
+"Kế hoạch sản xuất quý một cần lập thế nào để không vỡ tiến độ?",
+"q"
+]
+],
+[
+[
+"Khởi đầu, bộ phận kế hoạch gom mọi đơn hàng đã xác nhận trong quý, quy ra số giờ công cần cho từng tuần.",
+"f"
+]
+],
+[
+[
+"Kế tiếp, bộ phận này tính năng lực thật: số người có mặt nhân với số giờ làm, trừ phần máy dừng và làm lại.",
+"f"
+]
+],
+[
+[
+"Giả định bốn mươi công nhân, mỗi ngày tám giờ, hai mươi bốn ngày công, nhà máy có bảy nghìn sáu trăm tám mươi giờ công một tháng.",
+"n"
+]
+],
+[
+[
+"Nếu đơn hàng tháng ba cần chín nghìn giờ công, nhà máy thiếu một nghìn ba trăm hai mươi giờ, bằng khoảng mười bảy phần trăm năng lực.",
+"n"
+]
+],
+[
+[
+"Khi đã thấy phần thiếu, doanh nghiệp hãy chọn cách lấp thật sớm: làm thêm giờ trong giới hạn luật, thuê lao động thời vụ, hoặc thỏa thuận chuyển lịch giao một phần.",
+"f"
+]
+],
+[
+[
+"Khảo sát tháng hai năm vừa qua cũng cho thấy doanh nghiệp tuyển thêm chủ yếu bằng hợp đồng tạm thời.",
+"n"
+]
+],
+[
+[
+"Vật tư cũng cần khóa lịch theo từng tuần, để thợ không phải đứng chờ.",
+"f"
+]
+],
+[
+[
+"Ngay đầu tuần, quản lý sản xuất hãy lập một bảng ba cột: giờ công cần, giờ công có và phần thiếu của từng tuần.",
+"f"
+]
+],
+[
+[
+"Nhận thêm đơn khi chưa so với năng lực là cách nhanh nhất khiến cả quý giao hàng chậm.",
+"n"
+]
+],
+[
+[
+"Kế hoạch tốt là kế hoạch biết trước tuần nào thiếu người, thiếu máy hay thiếu vật tư.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là quyết toán thuế thu nhập cá nhân năm vừa qua với mức giảm trừ gia cảnh mới.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]

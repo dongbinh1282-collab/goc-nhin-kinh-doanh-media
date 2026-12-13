@@ -1,0 +1,142 @@
+[
+ {
+  "tap": 81,
+  "ngay": "2027-02-11",
+  "title": "Kế hoạch sản xuất quý một",
+  "desc": "Quy đơn hàng ra giờ công, so với năng lực thật và lấp phần thiếu sớm để không vỡ tiến độ.",
+  "tags": "#sanxuat #kehoach #nhamay #tiendo #doanhnghiep"
+ },
+ {
+  "tap": 82,
+  "ngay": "2027-02-12",
+  "title": "Quyết toán thuế thu nhập cá nhân với mức giảm trừ mới",
+  "desc": "Giảm trừ bản thân 15,5 triệu, người phụ thuộc 6,2 triệu: kế toán cần làm gì trước hạn 31/3.",
+  "tags": "#thue #TNCN #quyettoan #ketoan #doanhnghiep"
+ },
+ {
+  "tap": 83,
+  "ngay": "2027-02-13",
+  "title": "Chi phí bị loại khi quyết toán thuế",
+  "desc": "Những khoản đã ghi sổ vẫn bị loại khỏi chi phí được trừ và cách giữ đủ hồ sơ.",
+  "tags": "#thue #quyettoan #chiphi #ketoan #doanhnghiep"
+ },
+ {
+  "tap": 84,
+  "ngay": "2027-02-14",
+  "title": "Bảo vệ dữ liệu cá nhân trong doanh nghiệp",
+  "desc": "Mức phạt mới, hồ sơ nhân viên, dữ liệu khách hàng và việc cần làm ngay.",
+  "tags": "#dulieucanhan #phaply #nhansu #doanhnghiep #baomat"
+ },
+ {
+  "tap": 85,
+  "ngay": "2027-02-15",
+  "title": "Hộ chiếu số cho hàng vào châu Âu",
+  "desc": "Pin từ 18/2/2027 phải có mã quét; nhà sản xuất cần chuẩn bị dữ liệu gì để giữ đơn.",
+  "tags": "#xuatkhau #chauAu #hochieuso #sanxuat #doanhnghiep"
+ },
+ {
+  "tap": 86,
+  "ngay": "2027-02-16",
+  "title": "Điện mặt trời mái nhà có lời không?",
+  "desc": "Bán điện dư tới 50%, cách tính hoàn vốn và chọn quy mô theo điện dùng ban ngày.",
+  "tags": "#dienmattroi #nangluong #nhamay #chiphi #doanhnghiep"
+ },
+ {
+  "tap": 87,
+  "ngay": "2027-02-17",
+  "title": "Bảo trì phòng ngừa: đừng đợi máy hỏng",
+  "desc": "Lịch bảo dưỡng, kiểm tra đầu ngày và phụ tùng dự phòng cho máy chính.",
+  "tags": "#baotri #nhamay #sanxuat #vanhanh #doanhnghiep"
+ },
+ {
+  "tap": 88,
+  "ngay": "2027-02-18",
+  "title": "Định mức vật tư và hao hụt",
+  "desc": "Vài phần trăm hao hụt có thể ăn mất một phần ba lợi nhuận; cách đo và kiểm soát.",
+  "tags": "#dinhmuc #vattu #sanxuat #giathanh #doanhnghiep"
+ },
+ {
+  "tap": 89,
+  "ngay": "2027-02-19",
+  "title": "Giá thành từng đơn hàng",
+  "desc": "Ba phần của giá thành và cách biết đơn nào lời, đơn nào lỗ.",
+  "tags": "#giathanh #donhang #ketoan #loinhuan #doanhnghiep"
+ },
+ {
+  "tap": 90,
+  "ngay": "2027-02-20",
+  "title": "Hàng tồn lâu ngày tốn bao nhiêu?",
+  "desc": "Chi phí giữ hàng 20–30% mỗi năm, phân tuổi hàng và xử lý hàng trên sáu tháng.",
+  "tags": "#tonkho #kho #dongtien #quantri #doanhnghiep"
+ },
+ {
+  "tap": 91,
+  "ngay": "2027-02-21",
+  "title": "Lừa đảo đổi số tài khoản qua thư giả",
+  "desc": "Thư giả đối tác báo đổi tài khoản; bốn bước chặn lệnh chuyển tiền sai.",
+  "tags": "#luadao #thanhtoan #ketoan #baomat #doanhnghiep"
+ },
+ {
+  "tap": 92,
+  "ngay": "2027-02-22",
+  "title": "Gian lận nội bộ trong mua hàng",
+  "desc": "Mất khoảng 5% doanh thu mỗi năm; tách việc, ba giấy tờ khớp và kiểm tra đột xuất.",
+  "tags": "#gianlan #kiemsoat #muahang #quantri #doanhnghiep"
+ },
+ {
+  "tap": 93,
+  "ngay": "2027-02-23",
+  "title": "Phân quyền duyệt chi tiền",
+  "desc": "Bảng phân quyền theo mức tiền giúp chi nhanh mà vẫn chặt.",
+  "tags": "#duyetchi #kiemsoat #ketoan #quantri #doanhnghiep"
+ },
+ {
+  "tap": 94,
+  "ngay": "2027-02-24",
+  "title": "Phụ thuộc một khách hàng lớn",
+  "desc": "Đo tỷ trọng khách, đặt ngưỡng và giảm dần sự phụ thuộc.",
+  "tags": "#khachhang #doanhthu #kinhdoanh #quantri #doanhnghiep"
+ },
+ {
+  "tap": 95,
+  "ngay": "2027-02-25",
+  "title": "Dự phòng bảo hành: đừng để bất ngờ",
+  "desc": "Trích dự phòng ngay năm bán hàng, mức tối đa 5% và hoàn nhập khi hết hạn.",
+  "tags": "#baohanh #duphong #ketoan #thue #doanhnghiep"
+ },
+ {
+  "tap": 96,
+  "ngay": "2027-02-26",
+  "title": "Đăng ký nhãn hiệu kẻo mất tên",
+  "desc": "Nguyên tắc nộp đơn trước, thẩm định 5 tháng, thẩm định nhanh 3 tháng từ luật mới.",
+  "tags": "#nhanhieu #thuonghieu #sohuutritue #phaply #doanhnghiep"
+ },
+ {
+  "tap": 97,
+  "ngay": "2027-02-27",
+  "title": "Người thay thế cho vị trí chủ chốt",
+  "desc": "Mỗi việc quan trọng cần một người phó, tài liệu cách làm và quyền truy cập do công ty giữ.",
+  "tags": "#nhansu #kenhiem #quantri #vanhanh #doanhnghiep"
+ },
+ {
+  "tap": 98,
+  "ngay": "2027-02-28",
+  "title": "Hợp đồng bán hàng: 5 điều khoản giữ tiền",
+  "desc": "Lịch thanh toán, phạt tối đa 8%, bảo lưu quyền sở hữu, nghiệm thu và nơi giải quyết tranh chấp.",
+  "tags": "#hopdong #phaply #banhang #congno #doanhnghiep"
+ },
+ {
+  "tap": 99,
+  "ngay": "2027-03-01",
+  "title": "Đào tạo chéo: một người nhiều việc",
+  "desc": "Bảng ma trận kỹ năng giúp tìm điểm nghẽn và để mỗi công đoạn có người thay.",
+  "tags": "#daotao #nhansu #nhamay #sanxuat #doanhnghiep"
+ },
+ {
+  "tap": 100,
+  "ngay": "2027-03-02",
+  "title": "Tập 100: 5 bài học cốt lõi",
+  "desc": "Dòng tiền, giá thành, giữ khách, quy trình và lịch tuân thủ: năm điều doanh nghiệp nhỏ cần giữ.",
+  "tags": "#tap100 #kinhdoanh #quantri #doanhnghiep #baihoc"
+ }
+]
