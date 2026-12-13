@@ -1,0 +1,108 @@
+[
+[
+[
+"Theo một hãng tư vấn quản trị lớn của Mỹ, dự báo nhu cầu bằng trí tuệ nhân tạo có thể giảm sai số từ hai mươi đến năm mươi phần trăm.",
+"n"
+]
+],
+[
+[
+"Tình trạng hết hàng cũng có thể giảm tới sáu mươi lăm phần trăm.",
+"n"
+]
+],
+[
+[
+"Trong một báo cáo khác, hãng này ghi nhận một số doanh nghiệp giảm tồn kho hai mươi đến ba mươi phần trăm ngay đợt triển khai đầu.",
+"n"
+]
+],
+[
+[
+"Tuy vậy, khi phân tích khoảng một trăm doanh nghiệp, mức cải thiện tồn kho trung vị chỉ khoảng mười một phần trăm đến mười lăm phần trăm.",
+"n"
+]
+],
+[
+[
+"Doanh nghiệp ít người, ít vốn thì khởi động thế nào cho gọn?",
+"q"
+]
+],
+[
+[
+"Dự báo sai chiều nào cũng mất tiền: dự báo cao thì vốn nằm trong kho, dự báo thấp thì mất đơn mà không ai ghi lại.",
+"n"
+]
+],
+[
+[
+"Khâu đầu tiên là làm sạch dữ liệu bán hàng ít nhất hai năm, theo từng mã hàng và từng tuần.",
+"f"
+]
+],
+[
+[
+"Thiếu dữ liệu sạch, phần mềm hiện đại mấy cũng chỉ đoán sai nhanh hơn.",
+"n"
+]
+],
+[
+[
+"Khâu tiếp theo là đưa thêm mùa vụ, khuyến mãi và lịch Tết vào dữ liệu, vì đây là lúc dự báo bằng tay hay lệch nhất.",
+"f"
+]
+],
+[
+[
+"Khâu thứ ba là chạy thử cùng lúc dự báo cũ và dự báo mới trong ba tháng, rồi so sai số trên cùng mã hàng.",
+"f"
+]
+],
+[
+[
+"Giả như kho đang giữ hai tỷ đồng hàng tồn; giảm mười phần trăm là giải phóng hai trăm triệu đồng vốn.",
+"n"
+]
+],
+[
+[
+"Hai trăm triệu đó chưa tính phần chi phí kho bãi và hàng hư hỏng giảm theo.",
+"n"
+]
+],
+[
+[
+"Giống các doanh nghiệp trong nghiên cứu, đội kế hoạch giảm tồn kho từng bước, theo dõi dự báo đúng sai rồi mới giảm tiếp.",
+"n"
+]
+],
+[
+[
+"Đội kế hoạch hãy làm thử trước với hai mươi mã hàng bán chạy nhất, thay vì cả danh mục.",
+"f"
+]
+],
+[
+[
+"Vội mua phần mềm đắt tiền trước khi có dữ liệu bán hàng đáng tin là cái bẫy phổ biến.",
+"n"
+]
+],
+[
+[
+"Dữ liệu tốt mới cho dự báo tốt, và lợi ích chỉ đến khi doanh nghiệp giảm tồn kho có kỷ luật.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là tỷ giá đô la năm nay và cách giữ giá cho đơn hàng nhập khẩu.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]
