@@ -1,0 +1,90 @@
+[
+[
+[
+"Ở nhiều nhà máy nhỏ, nguyên vật liệu chiếm phần lớn giá thành sản phẩm.",
+"n"
+]
+],
+[
+[
+"Vì vậy, chỉ vài phần trăm hao hụt vượt định mức cũng đủ làm mất một phần lớn lợi nhuận.",
+"n"
+]
+],
+[
+[
+"Định mức vật tư là gì, và kiểm soát hao hụt thế nào?",
+"q"
+]
+],
+[
+[
+"Định mức là lượng vật tư cần cho một đơn vị sản phẩm, đã tính phần hao hụt cho phép.",
+"n"
+]
+],
+[
+[
+"Xét một nhà máy mà nguyên liệu chiếm sáu mươi phần trăm doanh thu và biên lợi nhuận là tám phần trăm.",
+"n"
+]
+],
+[
+[
+"Nếu dùng vượt định mức năm phần trăm vật tư, chi phí tăng ba phần trăm doanh thu, tức mất hơn một phần ba lợi nhuận.",
+"n"
+]
+],
+[
+[
+"Đầu tiên, tổ kỹ thuật đo định mức thật bằng cách cân, đếm vật tư cho vài lô mẫu, thay vì dùng số ước lượng.",
+"f"
+]
+],
+[
+[
+"Kế đến, thủ kho xuất vật tư theo định mức của từng lệnh sản xuất, phần xin thêm phải ghi lý do.",
+"f"
+]
+],
+[
+[
+"Sau đó, cuối mỗi lệnh, quản đốc so vật tư thực dùng với định mức và ghi lại phần dư, phần thiếu.",
+"f"
+]
+],
+[
+[
+"Phế liệu và đầu mẩu cũng cần cân, ghi sổ và bán có hóa đơn, vì đó cũng là tiền.",
+"n"
+]
+],
+[
+[
+"Trước cuối tháng, tổ kỹ thuật chọn ba sản phẩm bán chạy nhất và đo lại định mức trên một lô thực tế.",
+"f"
+]
+],
+[
+[
+"Định mức lập một lần rồi để nguyên nhiều năm, trong khi máy móc và tay nghề đã khác, là lỗi rất hay gặp.",
+"n"
+]
+],
+[
+[
+"Không đo hao hụt thì không biết lợi nhuận đang mất đi ở công đoạn nào.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là tính giá thành từng đơn hàng để biết đơn nào lời, đơn nào lỗ.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]

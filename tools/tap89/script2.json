@@ -1,0 +1,90 @@
+[
+[
+[
+"Không ít doanh nghiệp chỉ biết lời lỗ vào cuối năm, khi đã quá muộn để sửa từng đơn hàng.",
+"n"
+]
+],
+[
+[
+"Đơn hàng doanh thu lớn chưa chắc mang lại lợi nhuận lớn.",
+"n"
+]
+],
+[
+[
+"Đơn hàng nào đang lời, đơn nào đang lỗ?",
+"q"
+]
+],
+[
+[
+"Giá thành một đơn gồm ba phần: vật tư, nhân công trực tiếp và phần chi phí chung được phân bổ.",
+"n"
+]
+],
+[
+[
+"Vật tư tính theo lượng thực xuất cho chính đơn đó, có phiếu xuất kho đi kèm.",
+"f"
+]
+],
+[
+[
+"Nhân công tính theo số giờ công thực làm cho đơn, nhân với đơn giá giờ công.",
+"f"
+]
+],
+[
+[
+"Phần chi phí chung như điện, khấu hao máy, lương quản đốc được chia theo giờ công hoặc giờ chạy máy.",
+"f"
+]
+],
+[
+[
+"Giả định đơn hàng giá năm trăm triệu đồng, vật tư ba trăm triệu, nhân công tám mươi triệu, phần phân bổ chín mươi triệu.",
+"n"
+]
+],
+[
+[
+"Lợi nhuận gộp của đơn đó chỉ còn ba mươi triệu đồng, tức sáu phần trăm.",
+"n"
+]
+],
+[
+[
+"Nếu đơn phải làm lại hoặc giao gấp phải làm thêm giờ, phần lợi nhuận đó có thể về không.",
+"n"
+]
+],
+[
+[
+"Với hai đơn hàng vừa giao xong, kế toán hãy tính lại giá thành thật theo ba phần trên.",
+"f"
+]
+],
+[
+[
+"Chỉ nhìn doanh thu để ưu tiên khách hàng có thể khiến doanh nghiệp bận rộn mà vẫn lỗ.",
+"n"
+]
+],
+[
+[
+"Biết giá thành từng đơn mới biết đơn nào đáng nhận, đơn nào cần đàm phán lại.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là hàng tồn kho lâu ngày và khoản chi âm thầm mỗi năm.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]

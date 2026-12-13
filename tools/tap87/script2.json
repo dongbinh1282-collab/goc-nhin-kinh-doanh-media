@@ -1,0 +1,102 @@
+[
+[
+[
+"Theo một tập đoàn Đức, dừng máy bất ngờ lấy đi mười một phần trăm doanh thu của năm trăm công ty lớn nhất thế giới.",
+"n"
+]
+],
+[
+[
+"Báo cáo năm hai nghìn không trăm hai mươi tư đó ước tính thiệt hại gần một nghìn bốn trăm tỷ đô la mỗi năm.",
+"n"
+]
+],
+[
+[
+"Ở một nhà máy ô tô lớn, mỗi giờ ngừng sản xuất có thể mất hơn hai triệu đô la.",
+"n"
+]
+],
+[
+[
+"Với nhà sản xuất quy mô nhỏ, số tiền mất ít hơn, nhưng một máy chính hỏng có thể làm chậm cả đơn hàng.",
+"n"
+]
+],
+[
+[
+"Làm sao giảm dừng máy bất ngờ mà không tốn nhiều tiền?",
+"q"
+]
+],
+[
+[
+"Đầu tiên, quản đốc lập danh sách máy chính: máy nào dừng thì cả nhà máy phải chờ.",
+"f"
+]
+],
+[
+[
+"Kế đến, tổ bảo trì viết lịch bảo dưỡng theo giờ chạy cho từng máy: thay dầu, vệ sinh, siết ốc vít, kiểm tra dây đai.",
+"f"
+]
+],
+[
+[
+"Thêm nữa, mỗi đầu ngày, người đứng máy dành năm phút kiểm tra theo một phiếu ngắn.",
+"f"
+]
+],
+[
+[
+"Cuối cùng, kho giữ sẵn phụ tùng dễ hỏng cho máy chính, như dây đai và ổ trục.",
+"f"
+]
+],
+[
+[
+"Nếu máy chính hỏng một lần và làm mất mười giờ sản xuất, mỗi giờ tạo ra năm triệu đồng giá trị, thiệt hại là năm mươi triệu đồng.",
+"n"
+]
+],
+[
+[
+"Ngược lại, một bộ dây đai và vòng bi dự phòng có thể chỉ tốn vài triệu đồng.",
+"n"
+]
+],
+[
+[
+"Cùng báo cáo ấy nêu khách hàng dùng giải pháp bảo trì dự đoán của chính hãng giảm một nửa thời gian dừng máy ngoài kế hoạch.",
+"n"
+]
+],
+[
+[
+"Từ tuần này, quản đốc ghi lại mọi lần dừng máy: máy nào, bao lâu, vì sao.",
+"f"
+]
+],
+[
+[
+"Chỉ sửa khi hỏng là cách rẻ nhất trên giấy nhưng đắt nhất khi đơn hàng đang gấp.",
+"n"
+]
+],
+[
+[
+"Với máy chính, bảo dưỡng có kế hoạch rẻ hơn nhiều so với sửa chữa khi máy dừng giữa đơn hàng.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là định mức vật tư và hao hụt, nơi lợi nhuận lặng lẽ mất đi.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]
