@@ -1,0 +1,96 @@
+[
+[
+[
+"Vào mùa cao điểm hay khi có người nghỉ, nhà máy dễ bị nghẽn ở một công đoạn.",
+"n"
+]
+],
+[
+[
+"Công đoạn khác còn người nhưng không ai biết làm việc đang thiếu.",
+"n"
+]
+],
+[
+[
+"Làm sao để mỗi người làm được nhiều việc mà vẫn đảm bảo chất lượng?",
+"q"
+]
+],
+[
+[
+"Công cụ đơn giản là một bảng kỹ năng: mỗi hàng là một người, mỗi cột là một công đoạn.",
+"n"
+]
+],
+[
+[
+"Mỗi ô ghi một trong bốn mức: chưa biết, đang học, làm được, có thể dạy lại.",
+"n"
+]
+],
+[
+[
+"Trước tiên, quản đốc ghi bảng cho cả tổ, rồi treo ở nơi mọi người cùng thấy.",
+"f"
+]
+],
+[
+[
+"Kế đến, quản đốc tìm công đoạn chỉ có một người làm được, đó là điểm nghẽn.",
+"f"
+]
+],
+[
+[
+"Thêm nữa, tổ trưởng mỗi tháng chọn một người học thêm một công đoạn, có người giỏi kèm.",
+"f"
+]
+],
+[
+[
+"Cuối cùng, công ty gắn mức lương hoặc phụ cấp với số công đoạn mà người lao động làm được.",
+"f"
+]
+],
+[
+[
+"Giả định tổ mười người, mỗi người biết thêm một công đoạn trong ba tháng.",
+"n"
+]
+],
+[
+[
+"Nếu chọn đúng công đoạn đang thiếu người, mỗi công đoạn sẽ có ít nhất hai người thay được nhau.",
+"n"
+]
+],
+[
+[
+"Quản đốc tuần này hãy lập bảng kỹ năng cho tổ có nhiều đơn nhất.",
+"f"
+]
+],
+[
+[
+"Cho người mới làm công đoạn khó mà không kèm cặp sẽ tạo ra hàng lỗi.",
+"n"
+]
+],
+[
+[
+"Đa năng có kế hoạch giúp nhà máy linh hoạt mà không cần tuyển thêm ngay.",
+"k"
+]
+],
+[
+[
+"Phần sau sẽ là tập một trăm, nhìn lại những bài học cốt lõi đã cùng đi qua.",
+"p"
+],
+[
+"Hẹn gặp lại các bạn.",
+"p"
+]
+]
+]
