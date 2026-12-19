@@ -1,0 +1,78 @@
+[
+ [
+  [
+   "Hai nhân viên cùng chăm một khách, ai được tính doanh số khi hợp đồng được ký?",
+   "q"
+  ]
+ ],
+ [
+  [
+   "Khi chưa có quy tắc viết sẵn, nhân viên sẽ tranh khách và giữ thông tin của riêng mình.",
+   "n"
+  ]
+ ],
+ [
+  [
+   "Hậu quả là khách nhận hai báo giá khác nhau từ cùng một doanh nghiệp.",
+   "n"
+  ]
+ ],
+ [
+  [
+   "Trước hết, khách hàng thuộc về doanh nghiệp, không thuộc về cá nhân nhân viên.",
+   "f"
+  ]
+ ],
+ [
+  [
+   "Tiếp theo, người đang chăm sóc một đối tác sẽ giữ đối tác đó lâu dài.",
+   "f"
+  ]
+ ],
+ [
+  [
+   "Ngoài ra, mỗi công trình chỉ có một đầu mối và một hợp đồng.",
+   "f"
+  ]
+ ],
+ [
+  [
+   "Hai nhân viên gặp cùng một chủ đầu tư tự trao đổi để đưa về một đầu mối.",
+   "n"
+  ]
+ ],
+ [
+  [
+   "Điểm cuối cùng là doanh số được tính theo hạng mục mà mỗi người phụ trách.",
+   "f"
+  ]
+ ],
+ [
+  [
+   "Chẳng hạn, một công trình có cổng do người thứ nhất phụ trách và lan can do người thứ hai phụ trách.",
+   "n"
+  ]
+ ],
+ [
+  [
+   "Mỗi người nhận doanh số đúng phần hạng mục của mình, không phải chia đôi giá trị hợp đồng.",
+   "n"
+  ]
+ ],
+ [
+  [
+   "Khi quy tắc được viết sẵn, nhân viên quay sang hỗ trợ nhau thay vì tranh giành.",
+   "k"
+  ]
+ ],
+ [
+  [
+   "Phần sau sẽ là cách áp dụng cơ chế mới mà không làm nhân viên hụt thu nhập.",
+   "p"
+  ],
+  [
+   "Hẹn gặp lại các bạn.",
+   "p"
+  ]
+ ]
+]
